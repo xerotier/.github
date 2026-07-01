@@ -1,39 +1,39 @@
-# Xerotier.ai
+# Erebine.ai
 
 <div style="text-align: center;">
-<img src="https://xerotier.ai/xerotier-ogimage.png" alt="Project Logo" width="50%">
+<img src="https://erebine.ai/erebine-ogimage.png" alt="Project Logo" width="50%">
 </div>
 
 A high-performance, accelerated intelligence platform.
 
-Xerotier is an OpenAI-compatible inference platform that runs on your own
+Erebine is an OpenAI-compatible inference platform that runs on your own
 hardware. A router fronts the API; agents enroll against it with a join
 key and serve models from wherever the compute lives -- datacenter GPUs,
 CPU fleets, or the Mac on your desk. The standard libraries and tools
-that speak the OpenAI API speak to Xerotier unchanged.
+that speak the OpenAI API speak to Erebine unchanged.
 
 ## Get started
 
 - Run an inference agent in a container:
-  [container-agents](https://github.com/Xerotier/container-agents)
+  [container-agents](https://github.com/Erebine/container-agents)
 - Download prebuilt binaries for Linux and macOS:
-  [binaries](https://github.com/Xerotier/binaries)
-- Install with Homebrew: `brew install xerotier/tap/xeroctl`
-- Install with dnf or apt: [rpm](https://github.com/Xerotier/rpm),
-  [deb](https://github.com/Xerotier/deb)
+  [binaries](https://github.com/Erebine/binaries)
+- Install with Homebrew: `brew install erebine/tap/erebinectl`
+- Install with dnf or apt: [rpm](https://github.com/Erebine/rpm),
+  [deb](https://github.com/Erebine/deb)
 
 ## Repositories
 
 | Repository | What it is |
 | --- | --- |
-| [binaries](https://github.com/Xerotier/binaries) | Prebuilt binaries served through GitHub Releases |
-| [container-agents](https://github.com/Xerotier/container-agents) | Container images and compose files for the agents |
-| [homebrew-tap](https://github.com/Xerotier/homebrew-tap) | Homebrew tap for the Xerotier binaries |
-| [rpm](https://github.com/Xerotier/rpm) | RPM packaging |
-| [deb](https://github.com/Xerotier/deb) | Debian/Ubuntu packaging |
+| [binaries](https://github.com/erebine/binaries) | Prebuilt binaries served through GitHub Releases |
+| [container-agents](https://github.com/erebine/container-agents) | Container images and compose files for the agents |
+| [homebrew-tap](https://github.com/erebine/homebrew-tap) | Homebrew tap for the Erebine binaries |
+| [rpm](https://github.com/erebine/rpm) | RPM packaging |
+| [deb](https://github.com/erebine/deb) | Debian/Ubuntu packaging |
 
 ## Links
 
-- Site: [xerotier.ai](https://xerotier.ai)
-- Docs: [xerotier.ai/docs](https://xerotier.ai/docs)
-- Contact: hello@xerotier.ai
+- Site: [erebine.ai](https://erebine.ai)
+- Docs: [erebine.ai/docs](https://erebine.ai/docs)
+- Contact: hello@erebine.ai
