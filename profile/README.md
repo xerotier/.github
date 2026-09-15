@@ -18,7 +18,7 @@ that speak the OpenAI API speak to Erebine unchanged.
   [container-agents](https://github.com/Erebine/container-agents)
 - Download prebuilt binaries for Linux and macOS:
   [binaries](https://github.com/Erebine/binaries)
-- Install with Homebrew: `brew install erebine/tap/erebinectl`
+- Install with Homebrew: `brew install erebine/tap/erectl`
 - Install with dnf or apt: [rpm](https://github.com/Erebine/rpm),
   [deb](https://github.com/Erebine/deb)
 
