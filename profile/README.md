@@ -18,7 +18,7 @@ that speak the OpenAI API speak to Erebine unchanged.
   [container-agents](https://github.com/Erebine/container-agents)
 - Download prebuilt binaries for Linux and macOS:
   [binaries](https://github.com/Erebine/binaries)
-- Install with Homebrew: `brew install erebine/tap/erebinectl`
+- Install with Homebrew: `brew install erebine/tap/erectl`
 - Install with dnf or apt: [rpm](https://github.com/Erebine/rpm),
   [deb](https://github.com/Erebine/deb)
 
@@ -37,3 +37,13 @@ that speak the OpenAI API speak to Erebine unchanged.
 - Site: [erebine.ai](https://erebine.ai)
 - Docs: [erebine.ai/docs](https://erebine.ai/docs)
 - Contact: hello@erebine.ai
+
+## License
+
+Erebine is MIT-licensed agents, an open API, a proprietary control plane.
+The erectl client and the EIM and EEM agents are distributed as MIT-licensed
+binaries. The Erebine platform (router, control plane, frontend) is proprietary.
+Documentation and design papers are published under CC BY 4.0.
+
+- Licensing details: https://erebine.ai/docs/license
+- Trademark policy: https://erebine.ai/trademark
